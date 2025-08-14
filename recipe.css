@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: rgb(250, 252, 209);
+    width: 100vw;
+    height: 100vh;
+}
+
+.img-div {
+    width: 100vw;
+}
+
+.img {
+    width: 93vw;
+    height: 80vh;
+    margin: 40px 42px;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.h1-title {
+    font-size: 50px;
+    margin-left: 42px;
+    margin-bottom: 20px;
+}
+
+.p-desc {
+    font-size: 22px;
+    margin-left: 42px;
+    max-width: 1240px;
+}
+
+#preparation-time {
+    width: 93vw;
+    height: fit-content;
+    background-color: bisque;
+    margin: 42px 42px;
+    padding: 40px 40px;
+    border-radius: 20px;
+}
+
+.p-time{
+    font-size: 28px;
+    color: rgb(116, 3, 72);
+    margin-bottom: 20px;
+}
+
+.p-ul {
+    font-size: 22px;
+    text-decoration: dotted;
+}
+
+.p-li{
+    margin-bottom: 8px;
+}
+
+#ingredients{
+   font-size: 22px;
+    margin-left: 42px;
+}
+
+.p-space{
+    font-size: 40px;
+    margin-left: 42px;
+    color: brown;
+    margin-bottom: 20px;
+}
+
+.w-ll{
+    margin-left: 42px;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+.p-ll{
+    font-size: 22px;
+    margin: 20px;
+
+
+}
+
+.span {
+    color: brown;
+    margin-right: 23px;
+    font-weight: bold;
+}
+
+.inst-p {
+    margin-left: 42px;
+    font-size: 22px;
+    margin-bottom: 34px;
+}
